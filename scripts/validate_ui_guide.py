@@ -16,7 +16,7 @@ import sys
 
 
 def main():
-    ap = argparse.ArgumentParser(description="Validate CANoe Panel HTML Guide")
+    ap = argparse.ArgumentParser(description="Validate a generated two-layer Software UI HTML Operation Guide")
     ap.add_argument("--html", required=True, help="Path to generated HTML guide")
     ap.add_argument("--xvp", default="", help="Optional path to source .xvp Panel for 100%% symbol coverage check")
     ap.add_argument("--pdf", default="", help="Optional path to referenced PDF for #page= range validation")
